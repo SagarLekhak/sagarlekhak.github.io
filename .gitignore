@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+__pycache__/
+.qa/
+dist/
+
+/Sagar_Lekhak_MIT_Postdoc_CV .pdf

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sagarlekhak.github.io/sitemap.xml
