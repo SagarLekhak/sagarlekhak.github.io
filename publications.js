@@ -4,7 +4,7 @@ window.PUBLICATIONS = [
     "id": "lekhak2026uda",
     "year": 2026,
     "category": "journal",
-    "status": "Accepted",
+    "status": "Published",
     "title": "Unsupervised Domain Adaptation for RGB Surface-Landmine Detection: Sequence-Held-Out Evaluation on SULAND_v2",
     "authors": [
       "Sagar Lekhak",
@@ -13,9 +13,10 @@ window.PUBLICATIONS = [
       "Kiran Chandra Dahal",
       "Emmett J. Ientilucci"
     ],
-    "venue": "Remote Sensing · Accepted November 13, 2026",
-    "note": "Acceptance confirmed by the author. Publication details will be added when available.",
-    "bibtex": "@article{lekhak2026uda,\n  author = {Lekhak, Sagar and Joshi, Lalit and Shrestha, Anup and Dahal, Kiran Chandra and Ientilucci, Emmett J.},\n  title = {Unsupervised Domain Adaptation for {RGB} Surface-Landmine Detection: Sequence-Held-Out Evaluation on {SULAND\\_v2}},\n  year = {2026},\n  journal = {Remote Sensing},\n  note = {Accepted for publication on November 13, 2026; results from the author-supplied November 2026 source}\n}"
+    "venue": "Remote Sensing · 18(22), 3981 · Published November 19, 2026",
+    "bibtex": "@article{lekhak2026uda,\n  author = {Lekhak, Sagar and Joshi, Lalit and Shrestha, Anup and Dahal, Kiran Chandra and Ientilucci, Emmett J.},\n  title = {Unsupervised Domain Adaptation for {RGB} Surface-Landmine Detection: Sequence-Held-Out Evaluation on {SULAND\\_v2}},\n  journal = {Remote Sensing},\n  volume = {18},\n  number = {22},\n  pages = {3981},\n  year = {2026},\n  doi = {10.3390/rs18223981}\n}",
+    "url": "https://doi.org/10.3390/rs18223981",
+    "doi": "10.3390/rs18223981"
   },
   {
     "id": "baur2026comparison",
@@ -47,10 +48,18 @@ window.PUBLICATIONS = [
     "id": "lidar-lai-2026",
     "year": 2026,
     "category": "journal",
-    "status": "Accepted",
-    "title": "Enhancing Full-waveform LiDAR-based Leaf Area Index Modeling via Signal Deconvolution",
-    "authors": [],
-    "venue": "Remote Sensing Letters · Accepted September 2026 · Coauthor"
+    "status": "Published",
+    "title": "Enhancing full-waveform LiDAR-based Leaf area index modelling via signal deconvolution",
+    "authors": [
+      "Ramesh Bhatta",
+      "Manisha Das Chaity",
+      "Sagar Lekhak",
+      "Jan van Aardt"
+    ],
+    "venue": "Remote Sensing Letters · 17(12), 2229–2241 · Published October 17, 2026",
+    "url": "https://doi.org/10.1080/2150704X.2026.2747026",
+    "doi": "10.1080/2150704X.2026.2747026",
+    "bibtex": "@article{bhatta2026deconvolution,\n  author = {Bhatta, Ramesh and Chaity, Manisha Das and Lekhak, Sagar and van Aardt, Jan},\n  title = {Enhancing full-waveform {LiDAR}-based Leaf area index modelling via signal deconvolution},\n  journal = {Remote Sensing Letters},\n  volume = {17},\n  number = {12},\n  pages = {2229--2241},\n  year = {2026},\n  doi = {10.1080/2150704X.2026.2747026}\n}"
   },
   {
     "id": "lekhak2024metal",

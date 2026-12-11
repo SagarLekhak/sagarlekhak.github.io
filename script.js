@@ -34,7 +34,7 @@
         <h3>${paper.url ? `<a href="${escape(paper.url)}" target="_blank" rel="noopener">${escape(paper.title)}</a>` : escape(paper.title)}</h3>
         ${authors ? `<p class="publication-authors">${authors}</p>` : ''}
         <p class="publication-venue">${escape(paper.venue)}</p></div>
-        <div class="publication-actions">${paper.url ? `<a href="${escape(paper.url)}" target="_blank" rel="noopener" aria-label="Read ${escape(paper.title)}">Paper ↗</a>` : ''}${paper.code ? `<a href="${escape(paper.code)}" target="_blank" rel="noopener" aria-label="Code for ${escape(paper.title)}">Code ↗</a>` : ''}${paper.authors.length ? `<button type="button" class="cite-button" data-cite="${escape(paper.id)}" aria-label="Copy BibTeX for ${escape(paper.title)}">Cite ⧉</button>` : ''}</div>
+        <div class="publication-actions">${paper.url ? `<a href="${escape(paper.url)}" target="_blank" rel="noopener" aria-label="Read ${escape(paper.title)}">Paper</a>` : ''}${paper.code ? `<a href="${escape(paper.code)}" target="_blank" rel="noopener" aria-label="Code for ${escape(paper.title)}">Code</a>` : ''}${paper.authors.length ? `<button type="button" class="cite-button" data-cite="${escape(paper.id)}" aria-label="Copy BibTeX for ${escape(paper.title)}">Cite ⧉</button>` : ''}</div>
       </article>`;
     }).join('');
     count.textContent = `${papers.length} works`;
