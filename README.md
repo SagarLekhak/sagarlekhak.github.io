@@ -23,7 +23,7 @@ Official instructions: https://docs.github.com/en/pages/getting-started-with-git
 - **Biography, capabilities, recent work, fieldwork, awards, education, links:** edit `index.html`. Recent-work highlights should match the status and links in `publications.js`.
 - **Publications and status:** edit `publications.js`. The site provides filters and per-paper BibTeX copying. Also update `assets/publications.bib` and each stored `bibtex` entry when changing citation metadata. Complete BibTeX is currently available for nine works with verified author lists.
 - **Portrait:** replace `assets/portrait.jpg`.
-- **CV:** replace the PDF in `assets/`, and update the links and date labels in `index.html`. The supplied PDF is the latest CV provided by the author on November 14, 2026, saved as `assets/Sagar_Lekhak_CV.pdf`.
+- **CV:** the current CV is `assets/Sagar_Lekhak_CV.pdf`, updated December 11, 2026 from the author-supplied November CV, available recent research discussions, the revised doctoral proposal, and verified publication records. Edit `cv/Sagar_Lekhak_CV.tex`, compile with the command below, and update the CV link version and date labels in `index.html` when replacing the PDF.
 - **Colors, layout, typography:** edit `styles.css`.
 - **Custom domain or repository URL:** update the canonical URL, social image URL, JSON-LD, `sitemap.xml`, and `robots.txt` together. Add a `CNAME` file only when a domain has actually been configured.
 
@@ -34,3 +34,16 @@ The website self-hosts DM Sans and Manrope, with system-font fallbacks and their
 ## Content and media provenance
 
 See `CONTENT_SOURCES.md` for sources and outstanding content updates.
+
+## Rebuild the CV
+
+With TeX Live installed, run from the repository root:
+
+```bash
+mkdir -p .qa/cv-build
+pdflatex -interaction=nonstopmode -halt-on-error -output-directory=.qa/cv-build cv/Sagar_Lekhak_CV.tex
+pdflatex -interaction=nonstopmode -halt-on-error -output-directory=.qa/cv-build cv/Sagar_Lekhak_CV.tex
+cp .qa/cv-build/Sagar_Lekhak_CV.pdf assets/Sagar_Lekhak_CV.pdf
+```
+
+Review all three pages before publishing. The Pages workflow includes the compiled PDF; it does not deploy the CV source or local QA archives.

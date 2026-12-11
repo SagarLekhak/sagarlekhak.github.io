@@ -35,13 +35,13 @@
 
 ## Content still open to author updates
 
-- The latest CV is now supplied and linked as `assets/Sagar_Lekhak_CV.pdf`; the earlier public CV is retained only in local QA archives.
+- The current CV at `assets/Sagar_Lekhak_CV.pdf` was rebuilt December 11, 2026; the author-supplied November CV and earlier public CV are retained in local QA archives.
 - Exact final ROCX manuscript title and author lists for works in preparation.
 - The domain-adaptation article is now verified as published; its DOI and final metadata were added on December 11, 2026.
 - The collaborative LiDAR paper now has a verified author list, DOI, and final publication details. Final author metadata and status for the submitted UAS/vegetation manuscript remain pending.
 - Conference acceptance is distinguished from verified proceedings publication.
 
-The page displays the professional email address. The author-supplied CV is downloadable in its original form. Private correspondence, proposal files, and unpublished experimental results are not included.
+The page displays the professional email address. The downloadable CV is maintained from the author-supplied CV and verified updates. Private correspondence, proposal files, and unpublished experimental results are not included.
 
 ## December 11, 2026 profile update
 
@@ -56,4 +56,18 @@ The author requested a stronger, more attractive profile emphasizing academic wo
 - Latest-work cards retain the documented WHISPERS acceptance and distinguish ongoing ROCX research. No acceptance or publication status was advanced without a source. Multi-altitude HSI and ROCX manuscripts remain in preparation.
 - Existing fieldwork.jpg is now displayed, using the previously documented author-supplied EMI image. No new imagery was generated.
 
-Publisher records were reviewed through web search; local proposal content and unpublished experimental results were not uploaded. The original CV download is retained without modification.
+Publisher records were reviewed through web search; local proposal content and unpublished experimental results were not uploaded. The original CV was retained in local QA archives when the updated CV was built.
+
+## December 11, 2026 CV update
+
+The author requested an updated CV for the existing website, using recent ChatGPT discussions and available supporting information. Recent Codex task history was accessible; access to the author's complete ChatGPT history was not available.
+
+- Rebuilt the downloadable CV as a three-page academic document with editable LaTeX source at `cv/Sagar_Lekhak_CV.tex`. The prior November PDF is preserved at `.qa/cv-2026-12-11/Sagar_Lekhak_CV_before_update.pdf` and is excluded from publication.
+- Retained education, expected August 2027 graduation, appointments, teaching, service, honors, talks, and contact details from the author-supplied November CV. No unverified new award or appointment was added.
+- Moved the domain-adaptation paper from submitted manuscripts to published journal articles, using the publisher's title, author order, publication date, and DOI: https://www.mdpi.com/2072-4292/18/22/3981.
+- Replaced the LiDAR paper's accepted-only entry with its published citation, author list, volume, issue, pages, and DOI. Rechecked the indexed publisher record: https://www.tandfonline.com/doi/full/10.1080/2150704X.2026.2747026.
+- Kept SULAND_v2 as a submitted journal manuscript and preprint, consistent with https://arxiv.org/abs/2607.28996. Kept the WHISPERS contribution as accepted for oral presentation with proceedings forthcoming, consistent with https://arxiv.org/abs/2607.25310. Conference presentation does not establish proceedings publication.
+- Used the revised November proposal to describe matched RGB/HSI/usable thermal studies, visibility, registration, acquisition changes, and review effort as current research questions. Multi-altitude HSI and ROCX manuscripts remain in preparation; no final author lists were invented.
+- Described signature bootstrapping as a retrospective evaluation using simulated human review, consistent with the revised manuscript. No claim of prospective operator validation was added.
+- Added the existing public dataset, benchmark-code, signature-bootstrapping, tutorial, and science-communication links already documented on the website.
+- Added a visible December 2026 CV label and dated URL query to website CV links so visitors can retrieve the replacement PDF.

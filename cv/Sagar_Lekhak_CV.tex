@@ -1,0 +1,154 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.66in,top=0.55in,bottom=0.58in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+\usepackage{xcolor,enumitem,titlesec,fancyhdr}
+\definecolor{ink}{HTML}{17333B}
+\definecolor{accent}{HTML}{246B70}
+\definecolor{muted}{HTML}{52616A}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Sagar Lekhak},pdftitle={Sagar Lekhak | Curriculum Vitae | December 11, 2026},pdfsubject={Imaging science, UAV multisensor research, and humanitarian sensing}]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\linespread{1.0}
+\raggedright
+\setlist[itemize]{leftmargin=13pt,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=17pt,itemsep=6pt,topsep=4pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{ink}}{}{0pt}{}[\vspace{2pt}{\color{accent}\titlerule[0.5pt]}]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{muted}Sagar Lekhak \enspace|\enspace Curriculum vitae}
+\fancyfoot[R]{\footnotesize\color{muted}Updated December 11, 2026 \enspace|\enspace \thepage}
+\setlength{\footskip}{22pt}
+\newcommand{\role}[2]{\par\textbf{#1}\hfill\textcolor{muted}{#2}\par}
+\newcommand{\me}{\textbf{S. Lekhak}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\pageheading}[1]{{\Large\bfseries\color{ink}Sagar Lekhak}\hfill{\small\color{muted}#1}\par\vspace{3pt}}
+
+\begin{document}
+{\fontsize{27}{30}\selectfont\bfseries\color{ink}SAGAR LEKHAK}\par
+{\large Imaging Science PhD Researcher}\par
+Rochester Institute of Technology \enspace|\enspace Rochester, New York\par
+\href{mailto:sl3088@rit.edu}{sl3088@rit.edu} \enspace|\enspace +1 (585) 910 7179 \enspace|\enspace
+\href{https://sagarlekhak.github.io/}{sagarlekhak.github.io}\par
+\href{https://scholar.google.com/citations?user=Mkf-WgsAAAAJ}{Google Scholar} \enspace/\enspace
+\href{https://orcid.org/0009-0009-7896-6167}{ORCID} \enspace/\enspace
+\href{https://github.com/SagarLekhak}{GitHub} \enspace/\enspace
+\href{https://huggingface.co/SagarLekhak}{Hugging Face} \enspace/\enspace
+\href{https://www.linkedin.com/in/sagar-lekhak-439738281/}{LinkedIn}
+
+\section{Research profile}
+Imaging scientist and engineer studying UAV multisensor sensing and AI for small surface-landmine detection. Research connects field experiments, calibrated hyperspectral imaging, RGB benchmarks, domain adaptation, uncertainty quantification, and reproducible evaluation. Current doctoral work examines when matched RGB, hyperspectral, and usable thermal observations can recover missed targets or reduce false candidates, accounting for visibility, registration, acquisition changes, and analyst review effort.
+
+\section{Education}
+\role{PhD, Imaging Science \textnormal{--- Rochester Institute of Technology}}{Expected August 2027}
+Advisor: Emmett J. Ientilucci; Digital Imaging and Remote Sensing Laboratory.
+\role{MS, Imaging Science \textnormal{--- Rochester Institute of Technology}}{2025}
+GPA: 3.96/4.00. College of Science Graduate Delegate, 2026: selected by the Dean to represent graduates across six departments and deliver commencement remarks.
+\role{BE, Electronics and Communication Engineering}{2022}
+Tribhuvan University, Nepal.\par
+\textbf{Selected graduate coursework:} Computer Vision; Robust Machine Learning for Multidisciplinary Imaging Applications; Applied Machine Learning for Difficult Data; Spectral Image Analysis; Radiometry; Image Processing and Discrete Fourier Methods.
+
+\section{Research experience}
+\role{Graduate Researcher, Digital Imaging and Remote Sensing Laboratory, RIT}{2023--present}
+\begin{itemize}
+\item Helped coordinate the ROCX 2025 landmine experiment with RIT and Royal Military Academy of Belgium collaborators, investigating UAV and ground observations of 110 inert surface PFM-1 targets.
+\item Developed hyperspectral processing and detection workflows spanning radiometric calibration, reflectance retrieval, image registration, spectral analysis, and statistical and learned detectors.
+\item Contributed to comparative evaluation of 34 datasets across nine sensing modalities, examining capabilities and limitations for surface and buried threat detection.
+\item Developed RGB benchmarks and evaluated teacher--student domain adaptation using acquisition sequences held out from training, class-specific performance, and uncertainty-aware inference.
+\item Participating in planning for the proposed ROCX 2027 campaign, with interests in surface and subsurface detection and multimodal sensing.
+\end{itemize}
+\role{International Research Trainee, Universidad Polit\'ecnica de Cartagena, Spain}{2022}
+Erasmus+ KA107 traineeship: sensor integration, data acquisition, and system development for an integrated multisensor environmental-monitoring platform.
+
+\section{Selected research contributions}
+\begin{itemize}
+\item \textbf{SULAND\_v2:} Refined RGB annotations for 33,771 images and 12,433 bounding boxes; benchmarked 35 detector configurations across nine model families under domain shift.
+\item \textbf{Hyperspectral detection:} Developed VNIR benchmarks with 270 bands (approximately 398--1002 nm), pixel-level reference labels, and statistical and deep learning comparisons.
+\item \textbf{Signature bootstrapping:} Developed and retrospectively evaluated simulated human-in-the-loop spectral detection, tracking target discovery and candidate-review effort; released Python code.
+\item \textbf{Uncertainty analysis:} Investigated Monte Carlo dropout and ResNet-50 classification under noise and adversarial perturbations.
+\end{itemize}
+
+\newpage
+\pageheading{Publications and open research}
+\section{Peer-reviewed journal articles}
+\begin{enumerate}
+\item \me, L. Joshi, A. Shrestha, K. C. Dahal, and E. J. Ientilucci. ``Unsupervised Domain Adaptation for RGB Surface-Landmine Detection: Sequence-Held-Out Evaluation on SULAND\_v2.'' \textit{Remote Sensing}, 18(22), 3981, 2026. Published November 19, 2026. \doi{10.3390/rs18223981}.
+\item J. Baur, \me, G. Steinberg, A. Nikulin, T. de Smet, A. Brinkley, E. J. Ientilucci, F. Nitsche, H. Myers, J. Elliott, T. Bauch, N. Raqueno, and J. Frucci. ``A Comparative Evaluation of UAV-Based Remote Sensing and Geophysical Techniques for Landmine Detection on a Seeded Minefield.'' \textit{Remote Sensing}, 18(13), 2182, 2026. \doi{10.3390/rs18132182}.
+\item R. Bhatta, M. D. Chaity, \me, and J. van Aardt. ``Enhancing full-waveform LiDAR-based Leaf area index modelling via signal deconvolution.'' \textit{Remote Sensing Letters}, 17(12), 2229--2241, 2026. Published online October 17, 2026. \doi{10.1080/2150704X.2026.2747026}.
+\item \me, E. J. Ientilucci, and A. W. Brinkley. ``Viability of Substituting Handheld Metal Detectors with an Airborne Metal Detection System for Landmine and Unexploded Ordnance Detection.'' \textit{Remote Sensing}, 16(24), 4732, 2024. \doi{10.3390/rs16244732}.
+\end{enumerate}
+
+\section{Conference papers and accepted contributions}
+\begin{enumerate}
+\item \me, P. R. Pulakurthi, and E. J. Ientilucci. ``Human-in-the-Loop Signature Bootstrapping for UAV Hyperspectral PFM-1 Mine Detection.'' \textit{IEEE WHISPERS 2026}. Accepted for oral presentation; proceedings forthcoming. \arxiv{2607.25310}.
+\item \me, P. R. Pulakurthi, R. Bhatta, and E. J. Ientilucci. ``Benchmarking Deep Learning and Statistical Target Detection Methods for PFM-1 Landmine Detection in UAV Hyperspectral Imagery.'' \textit{IEEE IGARSS 2026}. Accepted; oral presentation. \arxiv{2602.10434}.
+\item \me, E. J. Ientilucci, D. Dera, and S. Ghosh. ``Uncertainty Quantification in Surface Landmines and UXO Classification Using MC Dropout.'' \textit{IEEE IGARSS 2025}. Presented. \arxiv{2510.06238}.
+\item \me, E. J. Ientilucci, J. Baur, and S. Ghosh. ``A UAV-Based VNIR Hyperspectral Benchmark Dataset for Landmine and UXO Detection.'' \textit{IEEE InGARSS 2025}. Oral presentation. \arxiv{2510.02700}.
+\end{enumerate}
+
+\section{Submitted manuscripts and work in preparation}
+\begin{itemize}
+\item \me, P. R. Pulakurthi, L. Joshi, R. Bhatta, and E. J. Ientilucci. ``SULAND\_v2: A Refined RGB Dataset and Deep Learning Object Detection Benchmark for UAV/UGV-Based Surface Landmine Detection Under Domain Shift.'' Journal manuscript submitted for peer review; preprint: \arxiv{2607.28996}.
+\item ``UAS Guided Harmonization of Airborne Imaging Spectroscopy for Scaling Leaf Area Index Retrieval in Fire Driven Mediterranean Shrublands.'' Submitted to \textit{ISPRS Open Journal of Photogrammetry and Remote Sensing}, August 2026. Coauthor.
+\item ``A Hyperspectral Benchmark for UAV-Based PFM-1 Landmine Detection Across Altitudes.'' Manuscript in preparation.
+\item ``ROCX Multisensor Landmine Detection.'' Working title; manuscript in preparation.
+\end{itemize}
+
+\section{Open datasets, software, and teaching resources}
+\begin{itemize}
+\item \textbf{SULAND\_v2 RGB dataset and benchmark:} \href{https://huggingface.co/datasets/SagarLekhak/SULAND_v2_RGB_Surface_Landmine_Dataset}{Dataset on Hugging Face}; \href{https://github.com/PrasannaPulakurthi/SULAND_v2}{benchmark code on GitHub}.
+\item \textbf{UAV hyperspectral PFM-1 benchmark:} \href{https://huggingface.co/datasets/SagarLekhak/pfm1-landmine-uav-vnir-hsi-IGARSS-2026}{VNIR imagery and target masks on Hugging Face}.
+\item \textbf{Signature bootstrapping:} \href{https://github.com/SagarLekhak/IEEE_WHISPERS_2026_UAV_HSI_PFM1}{Python implementation and candidate-review evaluation on GitHub}.
+\item \textbf{Hyperspectral target-detection tutorial:} \href{https://github.com/SagarLekhak/InGARSS_2025_HSI_Tutorial_Workshop}{InGARSS 2025 notebooks for preprocessing, detection, and evaluation}.
+\end{itemize}
+
+\newpage
+\pageheading{Recognition, engagement, and service}
+\section{Research honors and awards}
+\begin{itemize}
+\item \textbf{First Prize and People's Choice}, IEEE GRSS Excellence in Technical Communication Student Prize, IGARSS 2026.
+\item \textbf{Outstanding Innovation and Research Award}, IEEE Rochester Joint Chapters Meeting, 2026; presentation on UAV multisensor benchmarking and AI fusion research for humanitarian demining.
+\item \textbf{Best Student Oral Presentation}, IEEE STRATUS 2026.
+\item \textbf{Best Student Presentation Award}, CRC Press / Taylor \& Francis, 2026.
+\item \textbf{First Prize}, RIT PhD Three Minute Thesis Competition, 2025; ``No More Deadly Butterflies: Drone and AI Against Landmines.''
+\item \textbf{Second Prize}, IEEE GRSS Excellence in Technical Communication Student Prize, IGARSS 2025, Brisbane.
+\item \textbf{Steven M. Wear Endowed Fund Award}, RIT, 2024.
+\item \textbf{Erasmus+ KA107 Mobility Traineeship}, Universidad Polit\'ecnica de Cartagena, 2022.
+\end{itemize}
+
+\section{Selected talks and professional engagement}
+\begin{itemize}
+\item \textbf{IEEE Global Humanitarian Technology Conference (GHTC), 2026:} Invited speaker and academic sector representative on the ``Innovation in Mine Action'' panel with the Geneva International Centre for Humanitarian Demining (GICHD), Mines Advisory Group (MAG), and other mine-action organizations; discussed UAV multisensor imaging and AI for mine detection.
+\item \textbf{IEEE WHISPERS 2026, Glasgow:} Accepted oral presentation, ``Human-in-the-Loop Signature Bootstrapping for UAV Hyperspectral PFM-1 Mine Detection.''
+\item \textbf{IEEE IGARSS 2026, Washington, DC:} Two oral presentations on hyperspectral detection benchmarking and ``Toward UAV-Based Hyperspectral Detection of Surface PFM-1 Mines: Insights from the ROCX 2025 Campaign.''
+\item \textbf{IEEE STRATUS 2026, Rochester:} Oral presentation on the ROCX 2025 multisensor PFM-1 experiment.
+\item \textbf{IEEE InGARSS 2025, Bhubaneswar:} Oral presentation on UAV hyperspectral benchmark data.
+\item \textbf{IEEE IGARSS 2025, Brisbane:} Oral presentation on uncertainty quantification for mine and UXO classification.
+\item \textbf{Humanitarian Demining Innovation and Technology Summit (HITS24), Chesham, UK, September 2024:} Participation in an invitation-only summit of approximately 50 researchers, innovators, and entrepreneurs addressing sensing, benchmarking, and humanitarian demining.
+\end{itemize}
+
+\section{Teaching, mentoring, and academic service}
+\begin{itemize}
+\item \textbf{Teaching support, RIT:} Radiometry; Human Visual System; Linear and Fourier Methods for Imaging.
+\item \textbf{Mentoring, RIT Coding Resource Center:} Python, scikit-learn, and PyTorch.
+\item \textbf{Vice Chair}, IEEE Geoscience and Remote Sensing Society, Western New York Chapter, since 2025.
+\item \textbf{Peer reviewer:} IEEE Transactions on Geoscience and Remote Sensing; IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing; IEEE InGARSS 2025.
+\item \textbf{President}, Nepalese Student Association, RIT.
+\item \textbf{Licensed Engineer}, Nepal Engineering Council, since 2023.
+\end{itemize}
+
+\section{Technical expertise}
+\textbf{Imaging and sensing:} Hyperspectral and RGB imaging; radiometric calibration; reflectance retrieval; spectral target detection; multisensor registration; UAV remote sensing; computational imaging.\par
+\textbf{Machine learning and evaluation:} Computer vision; deep learning; domain adaptation; uncertainty quantification; sequence-held-out evaluation; precision--recall analysis; candidate-review effort.\par
+\textbf{Software:} Python, PyTorch, scikit-learn, OpenCV, ENVI, QGIS, DIRSIG, Git, Linux.
+
+\section{Science communication}
+\href{https://www.rit.edu/graduateschool/blog/preparing-3mt-tips-suggestions-and-lessons-my-journey}{``Preparing for 3MT: Tips, Suggestions, and Lessons from My Journey.''} RIT Graduate School, September 2026.
+\end{document}
