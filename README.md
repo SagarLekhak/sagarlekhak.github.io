@@ -46,4 +46,4 @@ pdflatex -interaction=nonstopmode -halt-on-error -output-directory=.qa/cv-build 
 cp .qa/cv-build/Sagar_Lekhak_CV.pdf assets/Sagar_Lekhak_CV.pdf
 ```
 
-Review all three pages before publishing. The Pages workflow includes the compiled PDF; it does not deploy the CV source or local QA archives.
+The CV uses the author's earlier two-page format: Latin Modern serif text, a centered contact header, uppercase section headings with black rules, and compact spacing. Keep this format for future content updates. Review both pages before publishing. The Pages workflow includes the compiled PDF; it does not deploy the CV source or local QA archives.

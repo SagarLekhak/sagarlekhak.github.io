@@ -71,3 +71,7 @@ The author requested an updated CV for the existing website, using recent ChatGP
 - Described signature bootstrapping as a retrospective evaluation using simulated human review, consistent with the revised manuscript. No claim of prospective operator validation was added.
 - Added the existing public dataset, benchmark-code, signature-bootstrapping, tutorial, and science-communication links already documented on the website.
 - Added a visible December 2026 CV label and dated URL query to website CV links so visitors can retrieve the replacement PDF.
+
+## CV format preference — December 11, 2026
+
+The author requested the earlier CV format after reviewing the redesigned download. The PDF was rebuilt in the prior two-page style, using Latin Modern serif type, a centered name/contact header, uppercase headings, black section rules, and the original section order. Updated research descriptions, publication statuses, and public-resource links were retained. Longer author lists are abbreviated with “et al.” as in the original CV; full author lists remain on the website. Teaching and mentoring again have their own section. The LaTeX source and rebuild instructions now preserve this format for future updates.
